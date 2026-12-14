@@ -99,24 +99,10 @@ scroll sideways when needed, and action buttons shrink to icons.
 
 ## 1. Architecture
 
-```
-┌─────────────┐      HTTPS/REST      ┌──────────────────────────┐
-│  Browser     │ ───────────────────▶ │  FastAPI (backend)       │
-│  (vanilla JS │ ◀─────────────────── │  - session auth          │
-│  dashboard)  │                      │  - zone/speaker CRUD     │
-└─────────────┘                      │  - media upload          │
-                                      │  - scheduler (APScheduler)│
-                                      └──────────┬────────────────┘
-                                                 │ RTP / G.711 (UDP multicast)
-                                                 ▼
-                                   ┌───────────────────────────────┐
-                                   │   LAN — multicast groups        │
-                                   │   239.x.x.x per zone/speaker    │
-                                   └───────────────────────────────┘
-                                      │            │            │
-                                  IP speaker    IP speaker    IP speaker
-                                  (zone 1)      (zone 1)      (zone 2)
-```
+<p align="center">
+  <img src="docs/readme/architecture-light.svg#gh-light-mode-only" alt="ZoneCast architecture: the browser talks to the ZoneCast server over HTTPS/REST; inside the server a REST API, a scheduler, storage (SQLite, media, backups), a media pipeline, an RTP sender and device provisioning; the RTP sender streams G.711 over UDP multicast to speaker, zone and all-call groups on the LAN, which IP speakers listen to; provisioning configures each speaker's paging list over HTTP; optional off-site backups to FTPS/FTP or SMB and an NTP time source" width="100%">
+  <img src="docs/readme/architecture-dark.svg#gh-dark-mode-only" alt="ZoneCast architecture: the browser talks to the ZoneCast server over HTTPS/REST; inside the server a REST API, a scheduler, storage (SQLite, media, backups), a media pipeline, an RTP sender and device provisioning; the RTP sender streams G.711 over UDP multicast to speaker, zone and all-call groups on the LAN, which IP speakers listen to; provisioning configures each speaker's paging list over HTTP; optional off-site backups to FTPS/FTP or SMB and an NTP time source" width="100%">
+</p>
 
 **Stack**
 - **Backend**: Python 3.11 + FastAPI (async, great for orchestrating network I/O and the scheduler) + SQLAlchemy 2.x + APScheduler.

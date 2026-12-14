@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" width="1200" height="880" role="img" aria-label="ZoneCast architecture">
+<defs>
+<marker id="head-d97706" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker>
+<marker id="head-0d6efd" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0d6efd"/></marker>
+<marker id="head-6e7781" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e7781"/></marker>
+</defs>
+<rect width="1200" height="880" fill="#ffffff"/>
+<rect x="30" y="95" width="228" height="110" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="30" y="107" width="4" height="86" rx="2" fill="#6e7781"/>
+<text x="48" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">Web browser</text>
+<text x="48" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Admin and operator</text>
+<text x="48" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Bootstrap 5 + vanilla JS</text>
+<text x="48" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">7 languages · light/dark</text>
+<rect x="340" y="30" width="560" height="470" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="362" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start">ZoneCast server</text>
+<text x="362" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Python 3.11 · FastAPI · Docker or native Ubuntu</text>
+<rect x="365" y="95" width="245" height="110" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="383" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">REST API</text>
+<text x="383" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Sessions, bcrypt, optional 2FA</text>
+<text x="383" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Strict CSP · works offline</text>
+<text x="383" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Two roles: admin, operator</text>
+<rect x="630" y="95" width="245" height="110" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="648" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">Scheduler</text>
+<text x="648" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Starts playback on time</text>
+<text x="648" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Holidays and custom dates</text>
+<text x="648" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Speaker checks every 5 min</text>
+<rect x="365" y="220" width="245" height="115" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="383" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">Storage</text>
+<text x="383" y="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">SQLite  data/zonecast.db</text>
+<text x="383" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">media/  audio files</text>
+<text x="383" y="310" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">backups/  archives</text>
+<rect x="630" y="220" width="245" height="115" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="648" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">Media pipeline</text>
+<text x="648" y="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Upload → ffmpeg → 8 kHz mono</text>
+<text x="648" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Bass and gain analysis</text>
+<text x="648" y="310" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Automatic backups</text>
+<rect x="365" y="350" width="245" height="130" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="365" y="362" width="4" height="106" rx="2" fill="#0d6efd"/>
+<text x="383" y="376" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">RTP sender</text>
+<text x="383" y="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">G.711 PCMU or PCMA</text>
+<text x="383" y="420" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">20 ms packets · TTL 8</text>
+<text x="383" y="440" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">One stream → one group</text>
+<rect x="630" y="350" width="245" height="130" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="630" y="362" width="4" height="106" rx="2" fill="#d97706"/>
+<text x="648" y="376" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">Provisioning</text>
+<text x="648" y="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Writes only the paging.* list</text>
+<text x="648" y="420" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Fanvil driver over HTTP</text>
+<text x="648" y="440" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Not in sync → pushed again</text>
+<rect x="940" y="95" width="230" height="110" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="958" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">Off-site backup</text>
+<text x="958" y="145" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Optional copy of archives</text>
+<text x="958" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">FTPS / FTP server</text>
+<text x="958" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">SMB 2/3 share</text>
+<rect x="940" y="220" width="230" height="95" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="958" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">NTP time source</text>
+<text x="958" y="270" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Set from the System panel</text>
+<text x="958" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Keeps schedules on time</text>
+<path d="M875,150 L938,150" fill="none" stroke="#6e7781" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-6e7781)"/>
+<path d="M900,268 L938,268" fill="none" stroke="#6e7781" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-6e7781)"/>
+<path d="M258,150 L363,150" fill="none" stroke="#6e7781" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-6e7781)"/>
+<path d="M363,175 L258,175" fill="none" stroke="#6e7781" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-6e7781)"/>
+<text x="299" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="middle">HTTPS · REST</text>
+<text x="299" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="middle">session cookie</text>
+<rect x="30" y="560" width="970" height="80" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="50" y="585" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">LAN / VLANs — UDP multicast (239.0.0.0/8)</text>
+<rect x="50" y="596" width="295" height="34" rx="17" fill="#eef4ff" stroke="#b6d0ff"/>
+<text x="197" y="618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328" text-anchor="middle">Speaker groups · one per speaker</text>
+<rect x="365" y="596" width="295" height="34" rx="17" fill="#eef4ff" stroke="#b6d0ff"/>
+<text x="512" y="618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328" text-anchor="middle">Zone groups · one per zone</text>
+<rect x="680" y="596" width="295" height="34" rx="17" fill="#eef4ff" stroke="#b6d0ff"/>
+<text x="827" y="618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328" text-anchor="middle">All-call group · 239.1.1.99:5004</text>
+<path d="M487,480 L487,557" fill="none" stroke="#0d6efd" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-0d6efd)"/>
+<text x="500" y="528" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0d6efd" text-anchor="start">RTP over UDP multicast</text>
+<rect x="60" y="690" width="260" height="95" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="78" y="716" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">IP speaker A</text>
+<text x="78" y="740" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Zone 1</text>
+<text x="78" y="760" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">listens: own · zone 1 · all-call</text>
+<path d="M190,640 L190,687" fill="none" stroke="#0d6efd" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-0d6efd)"/>
+<rect x="370" y="690" width="260" height="95" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="388" y="716" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">IP speaker B</text>
+<text x="388" y="740" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Zones 1 and 2</text>
+<text x="388" y="760" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">listens: own · zones 1, 2 · all-call</text>
+<path d="M500,640 L500,687" fill="none" stroke="#0d6efd" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-0d6efd)"/>
+<rect x="680" y="690" width="260" height="95" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="698" y="716" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1f2328" text-anchor="start">IP speaker C</text>
+<text x="698" y="740" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Zone 2</text>
+<text x="698" y="760" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">listens: own · zone 2 · all-call</text>
+<path d="M810,640 L810,687" fill="none" stroke="#0d6efd" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-0d6efd)"/>
+<text x="980" y="585" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#59636e" text-anchor="end">Any multicast-paging speaker: Fanvil, Algo, CyberData, Grandstream, Axis…</text>
+<path d="M875,415 L1110,415 L1110,815 L190,815" fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="7 5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190,815 L190,788" fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="7 5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-d97706)"/>
+<path d="M500,815 L500,788" fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="7 5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-d97706)"/>
+<path d="M810,815 L810,788" fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="7 5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-d97706)"/>
+<text x="890" y="384" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#d97706" text-anchor="start">HTTP to each device web UI</text>
+<text x="890" y="402" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#d97706" text-anchor="start">paging list · status checks</text>
+<path d="M30,852 L70,852" fill="none" stroke="#0d6efd" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-0d6efd)"/>
+<text x="82" y="856.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Audio: RTP multicast</text>
+<path d="M360,852 L400,852" fill="none" stroke="#d97706" stroke-width="2.4" stroke-dasharray="7 5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-d97706)"/>
+<text x="412" y="856.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Configuration: HTTP to the device</text>
+<path d="M690,852 L730,852" fill="none" stroke="#6e7781" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#head-6e7781)"/>
+<text x="742" y="856.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="start">Dashboard and services</text>
+</svg>
